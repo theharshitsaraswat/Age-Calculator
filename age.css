@@ -1,0 +1,73 @@
+body{background-color: rgb(37, 102, 243);}
+.mbox
+{
+    height: 150px;
+    width: 550px;
+    background-color: black;
+    margin: auto;
+    margin-top: 55px;
+    border-radius: 15px;
+    position: relative;
+}
+.udob
+{
+    height: 50px;
+    width: 235px;
+    text-align: center;
+}
+.btn
+{
+    height: 50px;
+    width: 115px;
+    margin-left: 25px;
+}
+.btn,.udob{border-radius: 7px; font-size: 19px; font-weight: bold;}
+.contain
+{
+    height: 57px;
+    width: 400px; 
+    left: 90px;
+    top: 45px;
+    position: absolute;
+}
+/* =========================Output================================ */
+.res
+{
+    height: 150px;
+    width: 550px;
+    /* background-color: yellow; */
+    margin: auto;
+    margin-top: 75px;
+}
+.agey
+{
+    height: 145px;
+    width: 25%;
+    float: left;
+    margin-left: 25px;
+    background-color: black;
+    border-radius: 10px;
+}
+.num,.mes{margin: auto;}
+
+.num{
+    height: 55px;
+    width: 95px;
+    font-size: 40px;
+    font-family: sans-serif;
+    text-align: center;
+    margin-top: 25px;
+    line-height: 55px;
+    font-weight: bold;
+    color: white;
+}
+.mes
+{
+    height: 40px;
+    width: 95px;
+    font-size: 21px;
+    text-align: center;
+    text-transform: capitalize;
+    font-family: sans-serif;
+    color: rgb(94, 91, 91);
+}
